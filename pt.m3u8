@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="龙王头" tvg-logo="" group-title="平潭监控",龙王头
+https://livevedio.cypingtan.com:8888/live/lwt.m3u8?hls_ctx=495z43p9&txSecret=b9faa812a4d318a04afa59c4f9bf3d58&txTime=6D1759E8
+
+#EXTINF:-1 tvg-name="坛南湾" tvg-logo="" group-title="平潭监控",坛南湾
+https://livevedio.cypingtan.com:8888/live/tnw-lyl.m3u8?hls_ctx=9lka3jzg&txSecret=0d810c60e78576da4f5b45dca8b865d9&txTime=6BD3E3A1
+
+#EXTINF:-1 tvg-name="镜沙" tvg-logo="" group-title="平潭监控",镜沙
+https://livevedio.cypingtan.com:8888/live/tnw-lyl.m3u8?hls_ctx=9lka3jzg&txSecret=0d810c60e78576da4f5b45dca8b865d9&txTime=6BD3E3A1
