@@ -8,8 +8,8 @@ https://livevedio.cypingtan.com:8888/live/tnw-lyl.m3u8?hls_ctx=9lka3jzg&txSecret
 #EXTINF:-1 tvg-name="镜沙" tvg-logo="" group-title="平潭监控",镜沙
 https://livevedio.cypingtan.com:8888/live/sjxbd.m3u8?hls_ctx=0c52j53h&txSecret=e17b00b524966c0b247d453caaa0a63d&txTime=6B35BCE7
 
-#EXTINF:-1 tvg-name="长江澳" tvg-logo="" group-title="平潭监控",镜沙
+#EXTINF:-1 tvg-name="长江澳" tvg-logo="" group-title="平潭监控",长江澳
 https://livevedio.cypingtan.com:8888/live/cja-hsrc.m3u8?txSecret=acf7f49118451c83fe0c8ed7bd3b8975&txTime=6B35BCE7
 
-#EXTINF:-1 tvg-name="东美村" tvg-logo="" group-title="平潭监控",镜沙
+#EXTINF:-1 tvg-name="东美村" tvg-logo="" group-title="平潭监控",东美村
 https://livevedio.cypingtan.com:8888/live/dmc.m3u8?hls_ctx=n0m5y5ti&txSecret=396ca918d01d0c473284e9f06bca18e8&txTime=6B35BCE7
